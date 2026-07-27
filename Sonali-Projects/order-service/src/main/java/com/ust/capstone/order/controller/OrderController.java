@@ -36,7 +36,7 @@ public OrderController(OrderService orderService){
     }
 
     @GetMapping("/{id}")
-    @Operation(summary="Get User by Id")
+    @Operation(summary="Get User by  Id")
     public ResponseEntity<OrderResponse> getOrder(@PathVariable Long id) {
         return orderService.getOrder(id).map(ResponseEntity::OK).orElse("not found");
     }
